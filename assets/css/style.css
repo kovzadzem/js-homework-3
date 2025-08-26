@@ -1,0 +1,45 @@
+body {
+  font-family: sans-serif;
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+
+h1 {
+  color: #333;
+}
+
+.controls {
+  margin-bottom: 16px;
+}
+
+.controls input,
+.controls select,
+.controls button {
+  margin-right: 8px;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.card:hover {
+  background-color: #e6f7ff;
+}
+
+.stats {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #555;
+}
+
+#counter {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
